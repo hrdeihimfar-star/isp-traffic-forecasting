@@ -1,0 +1,70 @@
+{
+  "settings": {
+    "mode": "smoke",
+    "v1": "/tmp/v1/main_full_h6_cpu",
+    "h": 6,
+    "seeds": [
+      11
+    ],
+    "budgets": [
+      5,
+      10,
+      20,
+      40
+    ],
+    "deadline": 1.0,
+    "samples": 400,
+    "reps": 1,
+    "bootstrap": 10000,
+    "tag": "main"
+  },
+  "versions": {
+    "python": "3.11.16 (main, Sep  1 2026, 00:14:22) [GCC 12.2.0]",
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "sklearn": "1.5.1",
+    "machine": "Linux-4.19.0-gvisor-x86_64-with-glibc2.36",
+    "cpu": ""
+  },
+  "files": {
+    "11/val/windows.csv.gz": "63c30b080163282cfa679b821784113c1767d0351074e6fb3a422509febf2556"
+  },
+  "v1": {
+    "args": {
+      "mode": "full",
+      "h": 6,
+      "seeds": null,
+      "device": "cpu",
+      "deadline": 1.0,
+      "samples": 2000,
+      "reps": 3,
+      "tag": "main"
+    },
+    "seeds": [
+      11,
+      23,
+      37,
+      53,
+      71
+    ],
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "torch": "2.6.0+cpu",
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "sklearn": "1.5.1",
+    "matplotlib": "3.9.2",
+    "machine": "Windows-10-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 151 Stepping 5, GenuineIntel",
+    "cuda": null,
+    "gpu": null,
+    "sha256": "1ca2a8c7a60f4ef718742c64bcf3052b3ff4e2eccc69a297de843dfb992e642d"
+  },
+  "code": {
+    "analysis_v2.py": "d5a9bf470aa7ff63b8bbd73d2af2e36323f6c9c3d67d75dca7696bcf5f8870a6",
+    "base.py": "6703f775bf8578c54234dc8020620aff8f31ffb374990bd61a7c663082ef669e",
+    "compat.py": "a5f2621ec8fc836d5ff2ff92dc34d78276262425c23820261c70f43b1a029e8b",
+    "models.py": "790d64e3096b76665b2c964befc09bb23313587312c8eabba50afcd898ad2fc9",
+    "router_v2.py": "2500a314586a3b075c2a2fca146ba428efc0e35dd38c016ebb94718ad2423bc2",
+    "run_v2.py": "dce9a084d746be36e01de868b7650de6fd87a82ff8c361685115fc7990350a01"
+  }
+}
