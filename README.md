@@ -4,7 +4,6 @@
 
 Private research snapshot for DLinear / PatchTST experiments on CPU. Check data, manuscript and model rights before sharing. This snapshot is not an independent temporal replication.
 
-- [راهنمای فارسی Git و بازیابی](Git_Guide_FA.md)
 - [V1](ISP/README_FA.md) · [V2](Adaptive_ISP_Forecasting_V2/README_FA.md) · [Protocol](Adaptive_ISP_Forecasting_V2/PROTOCOL_FA.md)
 - [Revised paper](paper/ISP_Routing_Revised.pdf) · [Audit](Revision_Audit.xlsx)
 
